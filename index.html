@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>Bannr Bot</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+:root{
+  --bg:#0b0e16;
+  --glass:rgba(255,255,255,.06);
+  --border:rgba(255,255,255,.12);
+  --text:#f3f4f6;
+  --muted:#9ca3af;
+  --accent:#3b82f6;
+  --accent2:#6366f1;
+  --radius:18px;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100dvh;
+  display:flex;
+  font-family:system-ui;
+  color:var(--text);
+  background:
+    radial-gradient(1000px 600px at 80% -10%, #1c2440, transparent),
+    radial-gradient(900px 500px at -10% 110%, #24144d, transparent),
+    var(--bg);
+}
+aside{
+  width:360px;
+  padding:16px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02));
+  backdrop-filter:blur(18px);
+  border-right:1px solid var(--border);
+}
+.card{
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:12px;
+}
+label{font-size:12px;color:var(--muted)}
+select,textarea,input,button{
+  width:100%;
+  margin-top:6px;
+  padding:10px 12px;
+  border-radius:12px;
+  border:1px solid var(--border);
+  background:rgba(0,0,0,.35);
+  color:var(--text);
+}
+textarea{min-height:160px;resize:vertical;font-family:monospace}
+button{
+  cursor:pointer;
+  font-weight:800;
+  border:none;
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+}
+button.secondary{background:rgba(255,255,255,.08)}
+.status{font-size:12px;color:var(--muted);text-align:center}
+details{background:rgba(255,255,255,.06);border-radius:14px;overflow:hidden}
+summary{padding:10px;cursor:pointer;font-weight:700;background:rgba(255,255,255,.08)}
+main{
+  flex:1;
+  padding:12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.viewer{
+  width:100%;
+  max-width:1200px;
+  background:var(--glass);
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:10px;
+  display:flex;
+  justify-content:center;
+}
+canvas{
+  width:100%;
+  max-height:82dvh;
+  background:#000;
+  border-radius:14px;
+}
+@media(max-width:900px){
+  body{flex-direction:column}
+  aside{width:100%}
+}
+</style>
+</head>
+
+<body>
+
+<aside>
+  <div class="card">
+    <label>Template</label>
+    <select id="template"></select>
+  </div>
+
+  <div class="card">
+    <label>Font (Local)</label>
+    <select id="font"></select>
+  </div>
+
+  <div class="card">
+    <label>Results (TEAM - KILL - POINT)</label>
+    <textarea id="input" placeholder="TEAM A - 12 - 30"></textarea>
+  </div>
+
+  <div class="card">
+    <details>
+      <summary>⚙ More Settings</summary>
+      <div style="padding:10px">
+        <label>Text Y Offset</label>
+        <input id="textYOffset" type="number" value="-22">
+
+        <label>Team Font Size</label>
+        <input id="teamSize" type="number">
+
+        <label>Kill / Point Font Size</label>
+        <input id="kpSize" type="number">
+
+        <label>Rotation</label>
+        <input id="rotation" type="number">
+
+        <label>Bold</label>
+        <select id="bold">
+          <option value="">JSON default</option>
+          <option value="1">Yes</option>
+          <option value="0">No</option>
+        </select>
+
+        <label>Auto Sort</label>
+        <select id="autoSort">
+          <option value="1" selected>On</option>
+          <option value="0">Off</option>
+        </select>
+      </div>
+    </details>
+  </div>
+
+  <button id="render">Render</button>
+  <button id="download" class="secondary">Download PNG</button>
+
+  <div id="status" class="status">Idle</div>
+</aside>
+
+<main>
+  <div class="viewer">
+    <canvas id="canvas"></canvas>
+  </div>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const status = t => $('status').textContent = t;
+const override = (u,d)=> (u!=='' && !isNaN(u)) ? +u : d;
+
+let TEMPLATE_CACHE=null, IMAGE_CACHE=null, CURRENT_FONT=null;
+let FONT_CACHE=new Set(), FULL_RENDER_DONE=false, FONT_LIST=[];
+
+async function loadTemplates(){
+  const list=await fetch('templates.json').then(r=>r.json());
+  template.innerHTML=list.map(t=>`<option value="${t.name}">${t.title}</option>`).join('');
+}
+
+async function loadFonts(){
+  FONT_LIST=await fetch('fonts.json').then(r=>r.json());
+  font.innerHTML=FONT_LIST.map(f=>`<option value="${f.name}">${f.title}</option>`).join('');
+}
+
+async function loadFontStrict(){
+  const name=font.value;
+  const def=FONT_LIST.find(f=>f.name===name);
+  if(!def) throw new Error('Font not found');
+  if(FONT_CACHE.has(name)){CURRENT_FONT=`"${name}"`;return;}
+  const face=new FontFace(name,`url(${def.file})`);
+  await face.load();
+  document.fonts.add(face);
+  const ok=await document.fonts.load(`16px "${name}"`);
+  if(!ok.length) throw 0;
+  FONT_CACHE.add(name);
+  CURRENT_FONT=`"${name}"`;
+}
+
+function parseInput(raw){
+  const rows=raw.split(/\n+/).map(l=>{
+    const p=l.split('-').map(x=>x.trim());
+    return {team:p[0],kill:+p[1]||0,point:+p[2]||0};
+  });
+  if(autoSort.value==1)
+    rows.sort((a,b)=>b.point-a.point||b.kill-a.kill);
+  return rows;
+}
+
+function drawText(ctx,text,rect,p,type){
+  if(!rect||!CURRENT_FONT) return;
+  const size=type==='team'
+    ? override(teamSize.value,p.font_size_team||56)
+    : override(kpSize.value,p.font_size_kp||40);
+  ctx.save();
+  ctx.translate(rect[0]+rect[2]/2,rect[1]+rect[3]/2);
+  ctx.rotate(override(rotation.value,p.rotation||0)*Math.PI/180);
+  ctx.font=`${override(bold.value,p.bold)?'bold':''} ${size}px ${CURRENT_FONT}`;
+  ctx.fillStyle=p[type+'_color']||'#fff';
+  ctx.textAlign='center';
+  ctx.textBaseline='middle';
+  ctx.fillText(text,0,-override(textYOffset.value,p.y_offset||0));
+  ctx.restore();
+}
+
+function renderSlots(ctx,json,rows){
+  let i=0;
+  for(const k in json.slots){
+    const s=json.slots[k], r=rows[i++];
+    if(!r) continue;
+    drawText(ctx,r.team,s.rect_abs.team,s.props,'team');
+    drawText(ctx,r.kill,s.rect_abs.kill,s.props,'kill');
+    if(!s.props.point_hidden)
+      drawText(ctx,r.point,s.rect_abs.point,s.props,'point');
+  }
+}
+
+function preview(){
+  if(!FULL_RENDER_DONE) return;
+  const ctx=canvas.getContext('2d');
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  ctx.drawImage(IMAGE_CACHE,0,0);
+  renderSlots(ctx,TEMPLATE_CACHE,parseInput(input.value));
+}
+
+async function doRender(){
+  try{
+    status('Rendering…');
+    await loadFontStrict();
+    TEMPLATE_CACHE=await fetch(`${template.value}.json`).then(r=>r.json());
+    IMAGE_CACHE=await new Promise(res=>{
+      const i=new Image();
+      i.onload=()=>res(i);
+      i.src=`${template.value}.png`;
+    });
+    const r=devicePixelRatio||1;
+    canvas.width=IMAGE_CACHE.width*r;
+    canvas.height=IMAGE_CACHE.height*r;
+    const ctx=canvas.getContext('2d');
+    ctx.setTransform(r,0,0,r,0,0);
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    ctx.drawImage(IMAGE_CACHE,0,0);
+    renderSlots(ctx,TEMPLATE_CACHE,parseInput(input.value));
+    FULL_RENDER_DONE=true;
+    status('Done ✅');
+  }catch(e){
+    console.error(e);
+    status(e.message||'Error ❌');
+  }
+}
+
+$('render').onclick = doRender;
+
+download.onclick=()=>{
+  const a=document.createElement('a');
+  a.download='render.png';
+  a.href=canvas.toDataURL();
+  a.click();
+};
+
+[input,textYOffset,teamSize,kpSize,rotation,bold,autoSort]
+  .forEach(el=>el.addEventListener('input',preview));
+
+(async()=>{
+  await loadTemplates();
+  await loadFonts();
+  status('Ready');
+})();
+</script>
+
+</body>
+</html>

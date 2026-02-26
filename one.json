@@ -1,0 +1,1175 @@
+{
+  "image": "roz.jpg",
+  "slots": {
+    "top1": {
+      "kill": "80",
+      "point": "98",
+      "rect_abs": {
+        "team": [
+          508,
+          236,
+          197,
+          44
+        ],
+        "kill": [
+          720,
+          235,
+          47,
+          44
+        ],
+        "point": [
+          791,
+          234,
+          41,
+          44
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.396875,
+          0.327778,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.5625,
+          0.326389,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.617969,
+          0.325,
+          0.032031,
+          0.061111
+        ]
+      },
+      "preview_name": "BOSS Amigos"
+    },
+    "top2": {
+      "kill": "74",
+      "point": "84",
+      "rect_abs": {
+        "team": [
+          509,
+          281,
+          197,
+          44
+        ],
+        "kill": [
+          719,
+          279,
+          47,
+          44
+        ],
+        "point": [
+          791,
+          279,
+          41,
+          44
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.397656,
+          0.390278,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.561719,
+          0.3875,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.617969,
+          0.3875,
+          0.032031,
+          0.061111
+        ]
+      },
+      "preview_name": "AON OP"
+    },
+    "top3": {
+      "kill": "59",
+      "point": "59",
+      "rect_abs": {
+        "team": [
+          510,
+          324,
+          197,
+          44
+        ],
+        "kill": [
+          720,
+          323,
+          47,
+          44
+        ],
+        "point": [
+          790,
+          324,
+          41,
+          44
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.398438,
+          0.45,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.5625,
+          0.448611,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.617188,
+          0.45,
+          0.032031,
+          0.061111
+        ]
+      },
+      "preview_name": "Snx legendary"
+    },
+    "top4": {
+      "kill": "56",
+      "point": "56",
+      "rect_abs": {
+        "team": [
+          510,
+          369,
+          197,
+          44
+        ],
+        "kill": [
+          719,
+          368,
+          47,
+          44
+        ],
+        "point": [
+          790,
+          367,
+          41,
+          44
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.398438,
+          0.5125,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.561719,
+          0.511111,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.617188,
+          0.509722,
+          0.032031,
+          0.061111
+        ]
+      },
+      "preview_name": "8K LEGEND"
+    },
+    "top5": {
+      "kill": "SPORTS",
+      "point": "47",
+      "rect_abs": {
+        "team": [
+          510,
+          413,
+          197,
+          44
+        ],
+        "kill": [
+          720,
+          412,
+          47,
+          44
+        ],
+        "point": [
+          789,
+          413,
+          41,
+          44
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.398438,
+          0.573611,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.5625,
+          0.572222,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.616406,
+          0.573611,
+          0.032031,
+          0.061111
+        ]
+      },
+      "preview_name": "UFC E"
+    },
+    "top6": {
+      "kill": "43",
+      "point": "49",
+      "rect_abs": {
+        "team": [
+          510,
+          456,
+          197,
+          44
+        ],
+        "kill": [
+          719,
+          456,
+          47,
+          44
+        ],
+        "point": [
+          789,
+          456,
+          41,
+          44
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.398438,
+          0.633333,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.561719,
+          0.633333,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.616406,
+          0.633333,
+          0.032031,
+          0.061111
+        ]
+      },
+      "preview_name": "OR ASSASSIN"
+    },
+    "top7": {
+      "kill": "44",
+      "point": "44",
+      "rect_abs": {
+        "team": [
+          511,
+          500,
+          197,
+          44
+        ],
+        "kill": [
+          719,
+          499,
+          47,
+          44
+        ],
+        "point": [
+          788,
+          499,
+          41,
+          44
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.399219,
+          0.694444,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.561719,
+          0.693056,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.615625,
+          0.693056,
+          0.032031,
+          0.061111
+        ]
+      },
+      "preview_name": "Shield Squad"
+    },
+    "top8": {
+      "kill": "42",
+      "point": "42",
+      "rect_abs": {
+        "team": [
+          510,
+          543,
+          197,
+          44
+        ],
+        "kill": [
+          719,
+          542,
+          47,
+          44
+        ],
+        "point": [
+          788,
+          543,
+          41,
+          44
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.398438,
+          0.754167,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.561719,
+          0.752778,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.615625,
+          0.754167,
+          0.032031,
+          0.061111
+        ]
+      },
+      "preview_name": "NR6 DREAM"
+    },
+    "top9": {
+      "kill": "33",
+      "point": "39",
+      "rect_abs": {
+        "team": [
+          510,
+          587,
+          197,
+          44
+        ],
+        "kill": [
+          719,
+          586,
+          47,
+          44
+        ],
+        "point": [
+          788,
+          586,
+          41,
+          44
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.398438,
+          0.815278,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.561719,
+          0.813889,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.615625,
+          0.813889,
+          0.032031,
+          0.061111
+        ]
+      },
+      "preview_name": "KOSKHOL TEAM"
+    },
+    "top10": {
+      "kill": "39",
+      "point": "39",
+      "rect_abs": {
+        "team": [
+          904,
+          237,
+          197,
+          44
+        ],
+        "kill": [
+          1121,
+          237,
+          47,
+          44
+        ],
+        "point": [
+          1187,
+          236,
+          91,
+          45
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.70625,
+          0.329167,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.875781,
+          0.329167,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.927344,
+          0.327778,
+          0.071094,
+          0.0625
+        ]
+      },
+      "preview_name": "CIC MAIN"
+    },
+    "top11": {
+      "kill": "36",
+      "point": "36",
+      "rect_abs": {
+        "team": [
+          903,
+          281,
+          197,
+          44
+        ],
+        "kill": [
+          1121,
+          282,
+          47,
+          44
+        ],
+        "point": [
+          1188,
+          281,
+          91,
+          43
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.705469,
+          0.390278,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.875781,
+          0.391667,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.928125,
+          0.390278,
+          0.071094,
+          0.059722
+        ]
+      },
+      "preview_name": "Ʀ¹ • ROYALて"
+    },
+    "top12": {
+      "kill": "32",
+      "point": "32",
+      "rect_abs": {
+        "team": [
+          903,
+          325,
+          197,
+          44
+        ],
+        "kill": [
+          1121,
+          326,
+          47,
+          44
+        ],
+        "point": [
+          1188,
+          325,
+          91,
+          43
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.705469,
+          0.451389,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.875781,
+          0.452778,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.928125,
+          0.451389,
+          0.071094,
+          0.059722
+        ]
+      },
+      "preview_name": "ViN legendry"
+    },
+    "top13": {
+      "kill": "24",
+      "point": "28",
+      "rect_abs": {
+        "team": [
+          903,
+          369,
+          197,
+          44
+        ],
+        "kill": [
+          1121,
+          368,
+          47,
+          44
+        ],
+        "point": [
+          1187,
+          368,
+          92,
+          43
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.705469,
+          0.5125,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.875781,
+          0.511111,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.927344,
+          0.511111,
+          0.071875,
+          0.059722
+        ]
+      },
+      "preview_name": "UFC LEGENDARY"
+    },
+    "top14": {
+      "kill": "25",
+      "point": "25",
+      "rect_abs": {
+        "team": [
+          902,
+          414,
+          197,
+          44
+        ],
+        "kill": [
+          1122,
+          411,
+          47,
+          44
+        ],
+        "point": [
+          1186,
+          410,
+          92,
+          45
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.704688,
+          0.575,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.876563,
+          0.570833,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.926562,
+          0.569444,
+          0.071875,
+          0.0625
+        ]
+      },
+      "preview_name": "NASL1"
+    },
+    "top15": {
+      "kill": "SPORTS",
+      "point": "22",
+      "rect_abs": {
+        "team": [
+          902,
+          457,
+          197,
+          44
+        ],
+        "kill": [
+          1122,
+          457,
+          47,
+          44
+        ],
+        "point": [
+          1185,
+          455,
+          94,
+          44
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.704688,
+          0.634722,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.876563,
+          0.634722,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.925781,
+          0.631944,
+          0.073438,
+          0.061111
+        ]
+      },
+      "preview_name": "Eи3・E"
+    },
+    "top16": {
+      "kill": "20",
+      "point": "20",
+      "rect_abs": {
+        "team": [
+          901,
+          499,
+          197,
+          44
+        ],
+        "kill": [
+          1121,
+          500,
+          47,
+          44
+        ],
+        "point": [
+          1184,
+          500,
+          96,
+          44
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.703906,
+          0.693056,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.875781,
+          0.694444,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.925,
+          0.694444,
+          0.075,
+          0.061111
+        ]
+      },
+      "preview_name": "𝐢𝐃 < 𝐃𝐀𝐑𝐊 𝐓𝐄𝐀𝐌"
+    },
+    "top17": {
+      "kill": "18",
+      "point": "18",
+      "rect_abs": {
+        "team": [
+          901,
+          543,
+          197,
+          44
+        ],
+        "kill": [
+          1120,
+          542,
+          47,
+          44
+        ],
+        "point": [
+          1184,
+          543,
+          95,
+          44
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.703906,
+          0.754167,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.875,
+          0.752778,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.925,
+          0.754167,
+          0.074219,
+          0.061111
+        ]
+      },
+      "preview_name": "TN Esport"
+    },
+    "top18": {
+      "kill": "18",
+      "point": "18",
+      "rect_abs": {
+        "team": [
+          901,
+          587,
+          197,
+          44
+        ],
+        "kill": [
+          1119,
+          587,
+          47,
+          44
+        ],
+        "point": [
+          1183,
+          586,
+          96,
+          40
+        ]
+      },
+      "props": {
+        "font_choice": "C:/Users/T A H A/Desktop/BebasNeue-Regular.ttf",
+        "font_size_team": 19,
+        "font_size_kp": 19,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "left",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.703906,
+          0.815278,
+          0.153906,
+          0.061111
+        ],
+        "kill": [
+          0.874219,
+          0.815278,
+          0.036719,
+          0.061111
+        ],
+        "point": [
+          0.924219,
+          0.813889,
+          0.075,
+          0.055556
+        ]
+      },
+      "preview_name": "AlbitMoghaddas"
+    }
+  }
+}

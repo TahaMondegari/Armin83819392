@@ -1,0 +1,1565 @@
+{
+  "image": "roozaneh.jpg",
+  "slots": {
+    "top1": {
+      "kill": "001",
+      "point": "001",
+      "rect_abs": {
+        "team": [
+          463,
+          282,
+          232,
+          30
+        ],
+        "kill": [
+          733,
+          282,
+          38,
+          32
+        ],
+        "point": [
+          786,
+          282,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.361719,
+          0.3,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.572656,
+          0.3,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.614062,
+          0.3,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "ILLUMINATI 69"
+    },
+    "top2": {
+      "kill": "002",
+      "point": "002",
+      "rect_abs": {
+        "team": [
+          639,
+          354,
+          232,
+          30
+        ],
+        "kill": [
+          910,
+          354,
+          38,
+          32
+        ],
+        "point": [
+          958,
+          354,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.499219,
+          0.376596,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.710938,
+          0.376596,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.748437,
+          0.376596,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "iD Light Walker"
+    },
+    "top3": {
+      "kill": "003",
+      "point": "003",
+      "rect_abs": {
+        "team": [
+          330,
+          426,
+          232,
+          30
+        ],
+        "kill": [
+          604,
+          428,
+          38,
+          32
+        ],
+        "point": [
+          649,
+          428,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.257812,
+          0.453191,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.471875,
+          0.455319,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.507031,
+          0.455319,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "R7 ROYAL"
+    },
+    "top4": {
+      "kill": "004",
+      "point": "004",
+      "rect_abs": {
+        "team": [
+          39,
+          515,
+          232,
+          30
+        ],
+        "kill": [
+          303,
+          514,
+          38,
+          32
+        ],
+        "point": [
+          342,
+          514,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.030469,
+          0.547872,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.236719,
+          0.546809,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.267188,
+          0.546809,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "iD PoWeR"
+    },
+    "top5": {
+      "kill": "005",
+      "point": "005",
+      "rect_abs": {
+        "team": [
+          39,
+          559,
+          232,
+          30
+        ],
+        "kill": [
+          305,
+          560,
+          38,
+          32
+        ],
+        "point": [
+          343,
+          561,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.030469,
+          0.594681,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.238281,
+          0.595745,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.267969,
+          0.596809,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "NX1 TEAM"
+    },
+    "top6": {
+      "kill": "006",
+      "point": "006",
+      "rect_abs": {
+        "team": [
+          45,
+          606,
+          232,
+          30
+        ],
+        "kill": [
+          306,
+          607,
+          38,
+          32
+        ],
+        "point": [
+          345,
+          607,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.035156,
+          0.644681,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.239063,
+          0.645745,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.269531,
+          0.645745,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "CU CLOB"
+    },
+    "top7": {
+      "kill": "007",
+      "point": "007",
+      "rect_abs": {
+        "team": [
+          40,
+          655,
+          232,
+          30
+        ],
+        "kill": [
+          306,
+          653,
+          38,
+          32
+        ],
+        "point": [
+          345,
+          653,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.03125,
+          0.696809,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.239063,
+          0.694681,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.269531,
+          0.694681,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "NINJA ESPORTS"
+    },
+    "top8": {
+      "kill": "008",
+      "point": "008",
+      "rect_abs": {
+        "team": [
+          46,
+          708,
+          232,
+          30
+        ],
+        "kill": [
+          307,
+          709,
+          38,
+          32
+        ],
+        "point": [
+          343,
+          711,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.035937,
+          0.753191,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.239844,
+          0.754255,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.267969,
+          0.756383,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "iD COBRA"
+    },
+    "top9": {
+      "kill": "sport",
+      "point": "009",
+      "rect_abs": {
+        "team": [
+          39,
+          764,
+          232,
+          30
+        ],
+        "kill": [
+          308,
+          764,
+          38,
+          32
+        ],
+        "point": [
+          345,
+          765,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.030469,
+          0.812766,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.240625,
+          0.812766,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.269531,
+          0.81383,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "Yajoj E"
+    },
+    "top10": {
+      "kill": "010",
+      "point": "010",
+      "rect_abs": {
+        "team": [
+          42,
+          820,
+          232,
+          30
+        ],
+        "kill": [
+          306,
+          820,
+          38,
+          32
+        ],
+        "point": [
+          343,
+          820,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.032813,
+          0.87234,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.239063,
+          0.87234,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.267969,
+          0.87234,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "FDSゝDarkSide"
+    },
+    "top11": {
+      "kill": "011",
+      "point": "011",
+      "rect_abs": {
+        "team": [
+          470,
+          515,
+          232,
+          30
+        ],
+        "kill": [
+          734,
+          515,
+          38,
+          32
+        ],
+        "point": [
+          773,
+          515,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.367188,
+          0.547872,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.573438,
+          0.547872,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.603906,
+          0.547872,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "iD ELECTRON TEAM"
+    },
+    "top12": {
+      "kill": "012",
+      "point": "012",
+      "rect_abs": {
+        "team": [
+          474,
+          563,
+          232,
+          30
+        ],
+        "kill": [
+          736,
+          562,
+          38,
+          32
+        ],
+        "point": [
+          777,
+          562,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.370312,
+          0.598936,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.575,
+          0.597872,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.607031,
+          0.597872,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "NPC FAMILY"
+    },
+    "top13": {
+      "kill": "13",
+      "point": "013",
+      "rect_abs": {
+        "team": [
+          474,
+          609,
+          232,
+          30
+        ],
+        "kill": [
+          736,
+          611,
+          38,
+          32
+        ],
+        "point": [
+          773,
+          610,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.370312,
+          0.647872,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.575,
+          0.65,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.603906,
+          0.648936,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "ESPL (ƩƤ)"
+    },
+    "top14": {
+      "kill": "14",
+      "point": "014",
+      "rect_abs": {
+        "team": [
+          471,
+          655,
+          232,
+          30
+        ],
+        "kill": [
+          737,
+          658,
+          38,
+          32
+        ],
+        "point": [
+          773,
+          655,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.367969,
+          0.696809,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.575781,
+          0.7,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.603906,
+          0.696809,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "GuT teryak"
+    },
+    "top15": {
+      "kill": "15",
+      "point": "015",
+      "rect_abs": {
+        "team": [
+          473,
+          709,
+          232,
+          30
+        ],
+        "kill": [
+          738,
+          709,
+          38,
+          32
+        ],
+        "point": [
+          776,
+          709,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.369531,
+          0.754255,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.576562,
+          0.754255,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.60625,
+          0.754255,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "Kalafe Team"
+    },
+    "top16": {
+      "kill": "16",
+      "point": "016",
+      "rect_abs": {
+        "team": [
+          477,
+          764,
+          232,
+          30
+        ],
+        "kill": [
+          738,
+          764,
+          38,
+          32
+        ],
+        "point": [
+          776,
+          764,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.372656,
+          0.812766,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.576562,
+          0.812766,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.60625,
+          0.812766,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "ToMoRo clan (TMR)"
+    },
+    "top17": {
+      "kill": "17",
+      "point": "017",
+      "rect_abs": {
+        "team": [
+          478,
+          820,
+          232,
+          30
+        ],
+        "kill": [
+          737,
+          819,
+          38,
+          32
+        ],
+        "point": [
+          776,
+          819,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.373437,
+          0.87234,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.575781,
+          0.871277,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.60625,
+          0.871277,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "VS • Nova"
+    },
+    "top18": {
+      "kill": "18",
+      "point": "18",
+      "rect_abs": {
+        "team": [
+          901,
+          512,
+          232,
+          30
+        ],
+        "kill": [
+          1163,
+          516,
+          38,
+          32
+        ],
+        "point": [
+          1203,
+          515,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.703906,
+          0.544681,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.908594,
+          0.548936,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.939844,
+          0.547872,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "F・FAMILY"
+    },
+    "top19": {
+      "kill": "19",
+      "point": "19",
+      "rect_abs": {
+        "team": [
+          899,
+          562,
+          232,
+          30
+        ],
+        "kill": [
+          1165,
+          559,
+          38,
+          32
+        ],
+        "point": [
+          1204,
+          559,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.702344,
+          0.597872,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.910156,
+          0.594681,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.940625,
+          0.594681,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "RvL ESPORTS"
+    },
+    "top20": {
+      "kill": "20",
+      "point": "20",
+      "rect_abs": {
+        "team": [
+          903,
+          609,
+          232,
+          30
+        ],
+        "kill": [
+          1166,
+          607,
+          38,
+          32
+        ],
+        "point": [
+          1204,
+          608,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.705469,
+          0.647872,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.910937,
+          0.645745,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.940625,
+          0.646809,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "Nj Galaxy"
+    },
+    "top21": {
+      "kill": "21",
+      "point": "21",
+      "rect_abs": {
+        "team": [
+          906,
+          653,
+          232,
+          30
+        ],
+        "kill": [
+          1166,
+          655,
+          38,
+          32
+        ],
+        "point": [
+          1204,
+          655,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.707812,
+          0.694681,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.910937,
+          0.696809,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.940625,
+          0.696809,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "legend of hands"
+    },
+    "top22": {
+      "kill": "22",
+      "point": "22",
+      "rect_abs": {
+        "team": [
+          908,
+          707,
+          232,
+          30
+        ],
+        "kill": [
+          1167,
+          708,
+          38,
+          32
+        ],
+        "point": [
+          1204,
+          707,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.709375,
+          0.752128,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.911719,
+          0.753191,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.940625,
+          0.752128,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "TEAM8"
+    },
+    "top23": {
+      "kill": "23",
+      "point": "23",
+      "rect_abs": {
+        "team": [
+          906,
+          763,
+          232,
+          30
+        ],
+        "kill": [
+          1169,
+          764,
+          38,
+          32
+        ],
+        "point": [
+          1207,
+          764,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.707812,
+          0.811702,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.913281,
+          0.812766,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.942969,
+          0.812766,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "AVENGERS"
+    },
+    "top24": {
+      "kill": "24",
+      "point": "24",
+      "rect_abs": {
+        "team": [
+          906,
+          821,
+          232,
+          30
+        ],
+        "kill": [
+          1169,
+          822,
+          38,
+          32
+        ],
+        "point": [
+          1207,
+          821,
+          48,
+          32
+        ]
+      },
+      "props": {
+        "font_choice": "c:\\Users\\T A H A\\Desktop\\New folder\\fonts\\blink.ttf",
+        "font_size_team": 10,
+        "font_size_kp": 10,
+        "team_color": "#ffffff",
+        "kill_color": "#ffffff",
+        "point_color": "#ffffff",
+        "stroke_color": "#000000",
+        "stroke_width": 0,
+        "text_opacity": 1.0,
+        "bold": false,
+        "italic": false,
+        "halign": "center",
+        "valign": "middle",
+        "point_hidden": false,
+        "tracking": 0,
+        "line_spacing": 1.0,
+        "locked": false,
+        "rotation": 0
+      },
+      "rect_rel": {
+        "team": [
+          0.707812,
+          0.873404,
+          0.18125,
+          0.031915
+        ],
+        "kill": [
+          0.913281,
+          0.874468,
+          0.029687,
+          0.034043
+        ],
+        "point": [
+          0.942969,
+          0.873404,
+          0.0375,
+          0.034043
+        ]
+      },
+      "preview_name": "HR⁶ FAMILY"
+    }
+  }
+}
